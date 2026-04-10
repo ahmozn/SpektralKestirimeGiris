@@ -1,7 +1,7 @@
 function analiz_otomatik(dosyaAdi, fs, windowSize, yMaxHam)
     % Veriyi yükle
     icerik = who('-file', dosyaAdi); 
-    index = contains(icerik, '_DE_time');
+    index = contains(icerik, '_FE_time');
     degiskenAdi = icerik{find(index, 1)};
     data = load(dosyaAdi, degiskenAdi);
     raw_data = data.(degiskenAdi);
