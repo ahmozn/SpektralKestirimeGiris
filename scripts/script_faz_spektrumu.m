@@ -1,5 +1,5 @@
 % --- Ayarlar ---
-maskeler = {'*DE_1000ornek.mat', '*FE_1000ornek.mat'};
+maskeler = {'*DE_6000ornek.mat', '*FE_6000ornek.mat'};
 pencereIsimleri = {'DE Faz Analizi', 'FE Faz Analizi'};
 fs = 12000;
 

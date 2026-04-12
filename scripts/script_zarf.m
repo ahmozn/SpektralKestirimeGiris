@@ -1,12 +1,12 @@
 % --- Ayarlar ---
 anaKlasor='RPM_1797';
-maskeler = {'*0HP_DE_1000ornek.mat', '*0HP_FE_1000ornek.mat'};
+maskeler = {'*0HP_DE_6000ornek.mat', '*0HP_FE_6000ornek.mat'};
 pencereIsimleri = {'Drive End (DE) Envelope Analizi', 'Fan End (FE) Envelope Analizi'};
 fs = 12000;
 
 % --- Manuel Limitler ve Filtre Ayarları ---
-bpLow = 2000;       % Band-pass alt limit (Hasar rezonansı arama)
-bpHigh = 5000;      % Band-pass üst limit
+bpLow = 20;       % Band-pass alt limit (Hasar rezonansı arama)
+bpHigh = 165;      % Band-pass üst limit
 yLimEnv = 0.25;     % Zarf spektrumu Y ekseni üst limiti
 xFreqLimit = 2000;   % Zarf spektrumu X ekseni (Arıza frekansları 0-500Hz arasıdır)
 
