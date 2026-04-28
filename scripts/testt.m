@@ -52,7 +52,7 @@ for fig_idx = 1:4
         idx_de = (fig_idx-1)*5 + j + 1;
         if idx_de <= length(dosyalarDE)
             [freq_x, amp_y]=load_and_plot(dosyalarDE{idx_de}, y_lim_time, y_lim_freq, j, 1, 5);
-            %alan_gauss1_curve(freq_x,amp_y,dosyalarDE{idx_de});
+            curve_exp2(freq_x,amp_y,dosyalarDE{idx_de});
         end
     end
     
@@ -60,7 +60,7 @@ for fig_idx = 1:4
         idx_fe = (fig_idx-1)*4 + j + 1;
         if idx_fe <= length(dosyalarFE)
             [freq_x, amp_y]=load_and_plot(dosyalarFE{idx_fe}, y_lim_time, y_lim_freq, j, 3, 5);
-            alan_gauss1_curve(freq_x,amp_y,dosyalarFE{idx_fe});
+            %max_exp2_curve(freq_x,amp_y,dosyalarFE{idx_fe});
         end
     end
 end
